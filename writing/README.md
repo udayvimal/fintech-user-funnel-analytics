@@ -4,6 +4,8 @@
 
 These are spec samples I wrote to show how I would market a checkout feature. They are not affiliated with any company. The feature in them is hypothetical. The numbers come from my own [fintech funnel case study](../README.md) in this repo, which uses simulated data built to mirror real payment behaviour.
 
+**Download the designed 5 page PDF version:** [Uday_Vimal_Product_Marketing_Portfolio.pdf](Uday_Vimal_Product_Marketing_Portfolio.pdf)
+
 What is inside:
 
 1. [Blog post](#1-blog-post) for merchants (long form)
